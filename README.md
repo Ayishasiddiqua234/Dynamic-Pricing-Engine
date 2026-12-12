@@ -14,3 +14,5 @@
 12.Suggested price increase or decrease.
 13.Displayed model performance using MAE.
 14.Displayed sample dataset.
+## Live Application
+[Click here to Open Dynamic Pricing Engine](https://ayisha-dynamic-pricing-engine-app.streamlit.app/)
